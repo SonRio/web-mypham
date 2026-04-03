@@ -1,0 +1,1 @@
+- [Glow Cosmetics SPA Build & Test Status](project-state.md) — Current build passing; ProductCard animation regression found in Phase 5

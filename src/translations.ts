@@ -1,0 +1,153 @@
+import { Translation, Language, Product } from './types';
+
+export const translations: Record<Language, Translation> = {
+  en: {
+    heroTitle: "Radiate Your Natural Beauty",
+    heroSubtitle: "Discover our curated collection of premium skincare and makeup products designed to make you glow from within.",
+    shopNow: "Shop Now",
+    featuredProducts: "Featured Products",
+    categories: "Categories",
+    addToCart: "Add to Cart",
+    cart: "Cart",
+    language: "Language",
+    footerText: "© 2026 Glow Cosmetics. All rights reserved.",
+    all: "All",
+    skincare: "Skincare",
+    makeup: "Makeup",
+    fragrance: "Fragrance",
+    productDetail: "Product Details",
+    orders: "Orders",
+    orderHistory: "Order History",
+    orderId: "Order ID",
+    status: "Status",
+    total: "Total",
+    date: "Date",
+    testimonials: "What Our Customers Say",
+    benefits: "Why Choose Us",
+    organic: "100% Organic",
+    crueltyFree: "Cruelty Free",
+    fastShipping: "Fast Shipping",
+    backToShop: "Back to Shop",
+    relatedProducts: "Related Products",
+    buyNow: "Buy Now",
+    noOrders: "You have no orders yet.",
+    processing: "Processing",
+    shipped: "Shipped",
+    delivered: "Delivered",
+    findStore: "Find a Store",
+    storeLocator: "Store Locator",
+    aiStudio: "AI Beauty Studio",
+    generateLook: "Generate Your Look",
+    promptPlaceholder: "Describe the makeup look or product you want to see...",
+    generate: "Generate",
+    nearbyStores: "Nearby Stores"
+  },
+  vi: {
+    heroTitle: "Tỏa Sáng Vẻ Đẹp Tự Nhiên",
+    heroSubtitle: "Khám phá bộ sưu tập mỹ phẩm cao cấp được tuyển chọn để giúp bạn rạng rỡ từ bên trong.",
+    shopNow: "Mua Ngay",
+    featuredProducts: "Sản Phẩm Nổi Bật",
+    categories: "Danh Mục",
+    addToCart: "Thêm Vào Giỏ",
+    cart: "Giỏ Hàng",
+    language: "Ngôn Ngữ",
+    footerText: "© 2026 Glow Cosmetics. Bảo lưu mọi quyền.",
+    all: "Tất Cả",
+    skincare: "Chăm Sóc Da",
+    makeup: "Trang Điểm",
+    fragrance: "Nước Hoa",
+    productDetail: "Chi Tiết Sản Phẩm",
+    orders: "Đơn Hàng",
+    orderHistory: "Lịch Sử Đơn Hàng",
+    orderId: "Mã Đơn Hàng",
+    status: "Trạng Thái",
+    total: "Tổng Cộng",
+    date: "Ngày",
+    testimonials: "Khách Hàng Nói Gì",
+    benefits: "Tại Sao Chọn Chúng Tôi",
+    organic: "100% Hữu Cơ",
+    crueltyFree: "Không Thử Nghiệm Trên Động Vật",
+    fastShipping: "Giao Hàng Nhanh",
+    backToShop: "Quay Lại Cửa Hàng",
+    relatedProducts: "Sản Phẩm Liên Quan",
+    buyNow: "Mua Ngay",
+    noOrders: "Bạn chưa có đơn hàng nào.",
+    processing: "Đang xử lý",
+    shipped: "Đã giao cho ĐVVC",
+    delivered: "Đã giao hàng",
+    findStore: "Tìm Cửa Hàng",
+    storeLocator: "Vị Trí Cửa Hàng",
+    aiStudio: "Phòng Thử Đồ AI",
+    generateLook: "Tạo Diện Mạo Của Bạn",
+    promptPlaceholder: "Mô tả phong cách trang điểm hoặc sản phẩm bạn muốn thấy...",
+    generate: "Tạo Ảnh",
+    nearbyStores: "Cửa Hàng Gần Đây"
+  }
+};
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "Rose Glow Serum",
+    price: 45,
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=800&auto=format&fit=crop",
+    category: "skincare",
+    description: "A lightweight, hydrating serum infused with pure rose extracts and hyaluronic acid. It absorbs quickly to leave your skin feeling soft, plump, and radiant. Perfect for all skin types, especially those seeking a natural glow."
+  },
+  {
+    id: 2,
+    name: "Velvet Matte Lipstick",
+    price: 28,
+    image: "https://images.unsplash.com/photo-1586776977607-310e9c725c37?q=80&w=800&auto=format&fit=crop",
+    category: "makeup",
+    description: "Our signature matte lipstick delivers intense color payoff with a weightless, velvet-smooth finish. Formulated with vitamin E and jojoba oil to keep your lips hydrated and comfortable throughout the day."
+  },
+  {
+    id: 3,
+    name: "Midnight Jasmine Perfume",
+    price: 85,
+    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=800&auto=format&fit=crop",
+    category: "fragrance",
+    description: "An enchanting floral fragrance that captures the essence of a moonlit garden. Notes of white jasmine, sandalwood, and a hint of vanilla create a sophisticated and long-lasting scent."
+  },
+  {
+    id: 4,
+    name: "Vitamin C Brightener",
+    price: 52,
+    image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop",
+    category: "skincare",
+    description: "A potent Vitamin C treatment designed to even out skin tone and reduce the appearance of dark spots. This antioxidant-rich formula protects against environmental stressors while boosting collagen production."
+  },
+  {
+    id: 5,
+    name: "Silk Foundation",
+    price: 38,
+    image: "https://images.unsplash.com/photo-1583241800698-e8ab01830a07?q=80&w=800&auto=format&fit=crop",
+    category: "makeup",
+    description: "Achieve a flawless, natural-looking complexion with our Silk Foundation. Its breathable, buildable formula provides seamless coverage that lasts for 12 hours without settling into fine lines."
+  },
+  {
+    id: 6,
+    name: "Hydra-Mist Toner",
+    price: 24,
+    image: "https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=800&auto=format&fit=crop",
+    category: "skincare",
+    description: "Refresh and balance your skin with this ultra-fine mist. Infused with cucumber water and aloe vera, it provides instant hydration and prepares your skin for the next steps in your routine."
+  },
+  {
+    id: 7,
+    name: "Golden Hour Highlighter",
+    price: 32,
+    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop",
+    category: "makeup",
+    description: "Capture the warmth of the golden hour with this creamy, luminous highlighter. Its finely milled pearls reflect light for a sophisticated, sun-kissed glow."
+  },
+  {
+    id: 8,
+    name: "Lavender Sleep Mask",
+    price: 18,
+    image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=800&auto=format&fit=crop",
+    category: "skincare",
+    description: "A soothing overnight mask that works while you sleep. Lavender oil calms the senses, while ceramides repair the skin barrier for a refreshed look by morning."
+  }
+];
